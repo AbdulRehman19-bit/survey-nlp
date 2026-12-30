@@ -167,3 +167,7 @@ A name the data did not produce is skipped with a warning.
 - Sentiment models are weaker on negation and sarcasm inside a theme.
 - Theme names are chosen by rules and are sometimes poor; rename them in the app.
 - Cached embeddings and run folders live on disk (`cache/`, `runs/`, both git-ignored). On a hosted app a restart can clear them, so the next run is slower.
+
+## Author
+
+Built by [Abdul Rehman](https://portfolio-abdul-rehman.netlify.app), AI engineer and full-stack developer.
